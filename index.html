@@ -1,329 +1,463 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Realco</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>Realco - Find Your Dream House</title>
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
+    <!-- Header -->
     <header>
         <div class="main-container">
             <div class="logo">
-                <img src="./IMAGE.png" alt="logo">
+                <svg width="120" height="32" viewBox="0 0 120 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="32" height="32" rx="8" fill="#d97657"/>
+                    <path d="M16 8L24 16L16 24L8 16L16 8Z" fill="white"/>
+                    <text x="40" y="22" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333">Realco</text>
+                </svg>
             </div>
-            
-            <nav>
+            <div class="burger-btn" id="BurgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="mobileMenu">
                 <ul class="nav-links">
                     <li><a href="#">Home</a></li>
-                    <li><a href="#">Properties <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-ChevronDown"><path d="M4 9l8 8 8-8"/></svg></a></li>
+                    <li><a href="#">Properties <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l8 8 8-8"/></svg></a></li>
                     <li><a href="#">About</a></li>
                     <li><a href="#">Contact</a></li>
                 </ul>
                 <div class="header-action">
-                <button class="search-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-Search"><path d="M21 21l-4.486-4.494M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0z"/></svg>Search</button>
-                <button class="cart-btn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-ShoppingBag"><path d="M3.977 9.84A2 2 0 0 1 5.971 8h12.058a2 2 0 0 1 1.994 1.84l.803 10A2 2 0 0 1 18.833 22H5.167a2 2 0 0 1-1.993-2.16l.803-10z"/><path d="M16 11V6a4 4 0 0 0-4-4v0a4 4 0 0 0-4 4v5"/></svg>Cart</button>
-                <button class="find-property-btn">Find a property</button>
-            </div>
+                    <button class="search-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 21l-4.486-4.494M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0z"/>
+                        </svg>
+                        Search
+                    </button>
+                    <button class="cart-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3.977 9.84A2 2 0 0 1 5.971 8h12.058a2 2 0 0 1 1.994 1.84l.803 10A2 2 0 0 1 18.833 22H5.167a2 2 0 0 1-1.993-2.16l.803-10z"/>
+                            <path d="M16 11V6a4 4 0 0 0-4-4v0a4 4 0 0 0-4 4v5"/>
+                        </svg>
+                        Cart
+                    </button>
+                    <button class="find-property-btn">Find a property</button>
+                </div>
             </nav>
         </div>
     </header>
-    <div class="main">
-        <div class="main1">
-            <button>Find your dream place</button>
-           <h1>Find house for your <br> 
-            family in minutes</h1>
-            <p>Aenean sodales mauris quis tellus facilisis, vel mattis <br>
-                 magna. Interdum curabitur eget aliquam elit in mauris <br>
-                  purus.</p>
-                  <input type="text" placeholder="Search" name="" id="">
-                  <button class="button">find property</button>
-        </div>
-        <div>
-            <img src="./IMAGE (1).svg" alt="">
-        </div>
-    </div>
-    <div class="main2">
-        <div>
-            <p class="p">As seen on the world's best <br>
-                 magazines and media </p>
-        </div>
-        <div>
-            <img src="Frame.svg" alt="">
-        </div>
-    </div>
-    <h1 class="h1">How it works</h1>
-    <p class="p1">Nunc laoreet consequat nunc at consequat. Praesent aliquam mi id efficitur pellentesque. <br>
-         Maecenas varius felis felis.</p>
+      <script>
+        const burgerBtn = document.getElementById('BurgerBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        burgerBtn.addEventListener('click', () => { 
+            mobileMenu.classList.toggle('active');
+            burgerBtn.classList.toggle('active');
+        });
+      </script>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Find house for your family in minutes</h1>
+                    <p>Discover your perfect home from our extensive listings. We make finding your dream property simple and stress-free.</p>
+                    
+                    <div class="search-box">
+                        <input type="text" placeholder="Search by location, property type...">
+                        <button class="btn btn-primary">Search Now</button>
+                    </div>
 
-         <div class="main3">
-            <div class="box1">
-                <img src="Frame.png" alt="">
-              <h3>find property</h3>
-              <p>Odales mauris quis tellus facilisis, vel mattis <br>
-                 magna interdum. Curabitur eget aliquam elit. In <br> 
-                 mauris purus, auctor a eleifend non.</p>
-            </div>
-            <div class="box2">
-                <img src="Frame (1).png" alt="" srcset="">
-                <h3>Make a deal</h3>
-                <p>Pellentesque suscipit mauris. Nam dictum, <br>
-                     erat a volutpat varius, urna nisi sollicitudin <br>
-                     orci, sagittis facilisis odio tortor ac mi.</p>
-            </div>
-            <div class="box3">
-                <img src="Frame (2).png" alt="">
-                <h3>Get your keys</h3>
-                <p>Nulla vel bibendum purus. Etiam tempus <br>
-                     quam vel pulvinar rutrum. Duis semper, <br>
-                    metus vitae fermentum consequat.</p>
-            </div>
-         </div>
-         <div class="main4">
-            <div class="main5">
-                   <button>Comfort First </button>
-                   <h1>The best houses for <br> family comfort</h1>
-                   <p>Ectus ipsum faucibus justo, et semper quam nisl in nibh. Proin <br>
-                     sollicitudin, lorem non posuere blandit.</p>
-                     <div class="button2">
-                     <button class="ggg">Explore properties</button>
-                     <button class="ggg1">Contact agent ></button>
-                     </div>
-            </div>
-            <div>
-                <img src="IMAGE (2).svg" alt="">
-            </div>
-         </div>
-
-         <div class="main6">
-            <div>
-                <img src="image333.svg" alt="">
-            </div>
-            <div>
-                <div class="main8">
-                <button>Quick and easy</button>
-                <h1 class="main9">Fast forward process</h1>
-                <p>Ut vitae nisi eu nisi maximus condimentum ac id purus. Duis sit amet mi <br>
-                     arcu praesent nec felis nisl.</p>
-                     </div>
-                     <div class="main7">
-                        <div>
-                     <img src="framepng.png" alt="">
-                     <h4>Affordable prices</h4>
-                     <p>Lorem ipsum dolor sit amet, <br>
-                         consectetur adipiscing elit. <br>
-                          Suspendisse varius enim in eros.</p>
-                          </div>
-                          <div>
-                          <img src="Framepng1.png" alt="">
-                          <h4>Less paper work</h4>
-                          <p>Curabitur porta luctus semper donec <br>
-                             eget lobortis leo ac finibus nisi.</p>
-                             </div>
-                     </div>
-                             <div class="button6">
-                             <button class="ggg">Explore properties</button>
-                             <button class="ggg1">Contact agent ></button>
-                             </div>
-            </div>
-         </div>
-         <img class="img3" src="image0.png" alt="">
-         <button class="button4">Properties</button>
-         <h1 class="main11">Houses in your favorite area</h1>
-         <div class="main12">
-         <img class="img2" src="Frame222.png" alt="">
-         </div>
-         <div class="button3">
-              <button class="ggg">Explore properties</button>
-               <button class="ggg1">Contact agent ></button>
-         </div>
-         <img src="image1.png" alt="">
-         <h1 class="main11">Locations</h1>
-         <p class="p2">Nunc mi ante, fringilla eget iaculis et, maximus vel purus integer lacus urna, aliquet non <br>
-            nisl sit amet.</p>
-            <div class="main13">
-                <div class="box4"> 
-                    <h4>San Francisco, CA</h4>
-                    <p class="p3">View Properties ></p>
+                    
                 </div>
-                <div class="box5">
-                    <h4>Los Angeles, CA</h4>
-                    <p class="p3">View Properties ></p>
-                </div>
-                <div class="box6">
-                    <h4>San Diego, CA</h4>
-                    <p class="p3">View Properties ></p>
+                <div class="hero-image">
+                    <img src="./IMAGE (1).svg" alt="Modern House">
                 </div>
             </div>
-   <div class="main13">
-    <div class="box4"> 
-        <h4>New York, NY</h4>
-        <p class="p3">View Properties ></p>
-    </div>
-    <div class="box5">
-        <h4>Las Vegas, NV</h4>
-        <p class="p3">View Properties ></p>
-    </div>
-    <div class="box6">
-        <h4>Miami, FL</h4>
-        <p class="p3">View Properties ></p>
-    </div>
-</div>  
-<div class="button5">
-              <button class="ggg">Explore properties</button>
-               <button class="ggg1">Contact agent ></button>
-</div>
-<div class="main15">
-    <div class="main16">
-<img src="Framenew.png" alt="">
-<h1 class="hh1">Families are our priority</h1>
-<p class="p3">Curabitur eget aliquam elit. In mauris purus, auctor a eleifend non, placerat vel arcu. In non <br>
-     consectetur lorem. Morbi non varius sapien suscipit mauri.</p>
-     <button class="button10">Get Started</button>
-</div>
-</div>
-<div class="main17">
-<h1 class="h11">What customers say</h1>
-<p>Faucibus orci luctus et ultrices posuere cubilia curae.</p>
-</div>
-<div class="main18">
-     <div class="swiper mySwiper">
-    <div class="swiper-wrapper">
-      <div class="swiper-slide"> <div class="box7">
-        <img src="otzivi.png" alt="">
-        <p class="p11">"Aliquam erat volutpat. Nulla pretium nec <br>
-             urna et convallis. Ut varius mi lacus, nec <br>
-              molestie libero ultricies nec. Aenean <br>
-               lacinia dui elit, ut gravida quam."</p>
-        <img src="che pisat neznay.png" alt="">
-    </div>
-</div>
+        </div>
+    </section>
 
-      <div class="swiper-slide"> <div class="box7">
-        <img src="otzivi.png" alt="">
-        <p class="p11">"Class aptent taciti sociosqu ad litora <br>
-             torquent per conubia nostra, per <br>
-              inceptos himenaeos. Morbi pretium <br>
-               iaculis ultricies. Aenean in leo vitae <br> 
-               tortor."</p>
-        <img src="четутписать.png" alt="">
+    <!-- Partners -->
+    <div class="container1">
+        <h2 class="h2">As seen on the world's best <br> magazines and media</h2>
+        <div class="partners">
+            <div class="partner"><img src="./IMAGE (2).svg" alt=""></div>
+            <div class="partner"><img src="./IMAGE (3).svg" alt=""></div>
+            <div class="partner"><img src="./IMAGE (4).svg" alt=""></div>
+            <div class="partner"><img src="./IMAGE (5).svg" alt=""></div>
+            <div class="partner"><img src="./IMAGE (6).svg" alt=""></div>
+        </div>
     </div>
-</div>
 
-      <div class="swiper-slide"> <div class="box7">
-        <img src="otzivi.png" alt="">
-        <p class="p11">"Condimentum viverra orci. Pellentesque <br>
-             suscipit odio nisl, non ultricies purus <br>
-              mattis eget. In placerat, lorem a sodales <br>
-               ullamcorper, eros nibh laoreet nisl."</p>
-                <img src="какая-то женщина.png" alt="">
-    </div>
-</div>
-     </div>
-    <div class="swiper-button-next"></div>
-    <div class="swiper-button-prev"></div>
-    <div class="swiper-pagination"></div>
-    </div>
-</div>
-<div class="background">
-<div class="main19">
-<button>Blog</button>
-<h1 class="h22">Latest Posts</h1>
-     <div class="main20">
-     <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. <br>
-     Praesent efficitur nibh massa morbi sagittis ornare dui in ornare.</p>
-     <div>
-     <button class="button7">View all</button>
-     </div>
-</div>
-</div>
-     <div class="main21">
-     <div class="box7">
-      <img src="picture1.svg" alt="">
-      <div class="display">
-        <button class="button9">Trends</button>
-        <p class="p33">May 10, 2022</p>
-      </div>
-      <h3>The 9 best homes in New York</h3>
-      <p>Integer tincidunt rutrum faucibus. Proin sit <br>
-         amet varius arcu. Aliquam vel leo augue <br>
-         donec.</p>
-         <button class="button8">Read more ></button>
-         </div>
-         <div class="box7">
-             <img src="picture2.svg" alt="">
-      <div class="display">
-        <button class="button9">DIY</button>
-        <p class="p33">May 10, 2022</p>
-      </div>
-      <h3>How to easily buy a house <br> with Realco</h3>
-      <p>Praesent nec felis nisl. Phasellus eget lacus a <br>
-         metus fringilla fermentum sit amet.</p>
-         <button class="button8">Read more ></button>
-         </div>
-         <div class="box7">
-            <img src="picture3.png" alt="">
-      <div class="display">
-        <button class="button9">DIY</button>
-        <p class="p33">May 10, 2022</p>
-      </div>
-      <h3>Renting houses - complete <br> guide</h3>
-      <p>Praesent nec felis nisl. Phasellus eget lacus a <br>
-         metus fringilla fermentum sit amet.</p>
-         <button class="button8">Read more ></button>
-         </div>
-</div>
-       <div class="main22">
-        <div>
-            <img src="IMAGE.png" alt="logo">
+    <!-- How it Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How it works</h2>
+            <p class="section-subtitle">Find your dream home in three simple steps</p>
+
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-HomeAlt1"><path d="M21 19v-6.733a4 4 0 0 0-1.245-2.9L13.378 3.31a2 2 0 0 0-2.755 0L4.245 9.367A4 4 0 0 0 3 12.267V19a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z"/><path d="M9 15a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6H9v-6z"/></svg></div>
+                    <h3>Find property</h3>
+                    <p>Browse through our extensive collection of properties across different locations and price ranges</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-Phone"><path d="M10.554 6.24L7.171 2.335c-.39-.45-1.105-.448-1.558.006L2.831 5.128c-.828.829-1.065 2.06-.586 3.047a29.207 29.207 0 0 0 13.561 13.58c.986.479 2.216.242 3.044-.587l2.808-2.813c.455-.455.456-1.174.002-1.564l-3.92-3.365c-.41-.352-1.047-.306-1.458.106l-1.364 1.366a.462.462 0 0 1-.553.088 14.557 14.557 0 0 1-5.36-5.367.463.463 0 0 1 .088-.554l1.36-1.361c.412-.414.457-1.054.101-1.465z"/></svg></div>
+                    <h3>Make a deal</h3>
+                    <p>Connect with property owners and negotiate the best deal that suits your budget</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-Key"><path d="M8 18l2-2h2l1.36-1.36a6.5 6.5 0 1 0-3.997-3.992L2 18v4h4l2-2v-2z"/><circle cx="17" cy="7" r="1"/></svg></div>
+                    <h3>Get your keys</h3>
+                    <p>Complete the paperwork and move into your new home with our seamless process</p>
+                </div>
+            </div>
         </div>
-        <div>
-            <p class="p44">Pages <br> <br> Home <br> <br> About <br> <br> Blog <br> <br> Agents <br> <br> Contact <br> <br> FAQs </p>
+    </section>
+
+    <!-- Best Houses -->
+    <section class="best-houses">
+        <div class="container">
+            <div class="section-content">
+                <div class="content-text">
+                    <button class="content-btn">Comfort first</button>
+                    <h2>The best houses for <br> family comfort</h2>
+                    <p>We carefully select properties that offer the perfect blend of comfort, location, and value for your family.</p>
+
+                    <button class="Explore">Explore properties</button>
+                    <button class="Contact">Contact agent<svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-ChevronRightSmall"><path d="M9 6l6 6-6 6"/></svg></button>
+                    
+                    
+                </div>
+                <div class="content-image">
+                    <img src="./IMAGE (7).svg" alt="Beautiful House Interior">
+                </div>
+            </div>
         </div>
-          <p class="p44">CMS Pages <br> <br> Property <br> <br> Property Single <br> <br> Blog Categories <br> <br> Blog Single <br> <br> Agent Single
-        <div>
-             <p class="p44">Utility Pages <br> <br> Style Guide<br> <br> Changelog <br> <br> Licenses <br> <br> 404 <br> <br> Password <br> <br> Search </p>
+    </section>
+
+    <!-- Process -->
+    <section class="process">
+        <div class="container">
+            <div class="section-content">
+                <div class="content-image">
+                    <img src="./IMAGE (8).svg" alt="Modern Kitchen">
+                </div>
+                <div class="content-text">
+                                        <button class="content-btn">Quick and easy</button>
+
+                    <h2>Fast forward process</h2>
+                    <p>Ut vitae nisi eu nisi maximus condimentum ac id purus. Duis sit amet mi <br> arcu praesent nec felis nisl.</p>
+                    
+                    <div class="process-features">
+                        <div class="process-card">
+                            <div class="process-icon"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-Money"><path d="M2 7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7z"/><circle cx="12" cy="12" r="3"/><path d="M2 9v0a4 4 0 0 0 4-4v0"/><path d="M18 19v0a4 4 0 0 1 4-4v0"/></svg></div>
+                            <div>
+                                <h3>Documentation</h3>
+                                <p>Quick and easy paperwork handled by our professional team</p>
+                            </div>
+                        </div>
+                        <div class="process-card">
+                            <div class="process-icon"><svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-File"><path d="M4 4v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.342a2 2 0 0 0-.602-1.43l-4.44-4.342A2 2 0 0 0 13.56 2H6a2 2 0 0 0-2 2z"/><path d="M9 13h6"/><path d="M9 17h3"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/></svg></div>
+                            <div>
+                                <h3>Fast process</h3>
+                                <p>Get your dream home in record time with our efficient workflow</p>
+                            </div>
+                        </div>
+                    </div>
+                      <button class="Explore">Explore properties</button>
+                    <button class="Contact">Contact agent<svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-ChevronRightSmall"><path d="M9 6l6 6-6 6"/></svg></button>
+                    
+                </div>
+            </div>
         </div>
-         <div>
-            <p class="p44">Subscribe</p>
-            <p class="p55">Join our newsletter to stay up to date on features and <br>
-                 releases.</p>
-                 <input type="text" placeholder="Enter your Email" name="" id="">
-                  <button class="button">Subscribe</button>
-                  <p class="p55">By subscribing you agree to with our Privacy Policy</p>
-         </div>
-         </div>
-         </div>
-         <div class="main23">
-         <p>© Realco by Minimal Square </p>
-         <img src="соцсети.svg" alt="">
-         </div>
-          <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-           <script>
-    var swiper = new Swiper(".mySwiper", {
-        loop: true,
-        autoplay: {
-            delay: 1000,
-        },    
-      spaceBetween: 30,
-      centeredSlides: true,
-      autoplay: {
-        delay: 2500,
-        disableOnInteraction: false,
-      },
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-      },
-      navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev",
-      },
-    });
-  </script>
+    </section>
+
+    <!-- Houses in Favorite Area -->
+    <section class="houses-section">
+        <div class="container">
+            <h2 class="section-title">Houses in your favorite area</h2>
+            <div class="houses-grid">
+                <div class="house-card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=300&fit=crop" alt="House" class="house-image">
+                    <div class="house-info">
+                        <h3 class="house-title">Great house in Los Angeles</h3>
+                        <p class="house-price">$2,350,000</p>
+                        <p class="house-location">📍 Los Angeles, CA</p>
+                        <div class="house-features">
+                            <span>🛏️ 4 beds</span>
+                            <span>🚿 3 baths</span>
+                            <span>📐 2,500 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="house-card">
+                    <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=400&h=300&fit=crop" alt="House" class="house-image">
+                    <div class="house-info">
+                        <h3 class="house-title">The house in San Diego</h3>
+                        <p class="house-price">$1,850,000</p>
+                        <p class="house-location">📍 San Diego, CA</p>
+                        <div class="house-features">
+                            <span>🛏️ 3 beds</span>
+                            <span>🚿 2 baths</span>
+                            <span>📐 1,800 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="house-card">
+                    <img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=400&h=300&fit=crop" alt="House" class="house-image">
+                    <div class="house-info">
+                        <h3 class="house-title">Classic house in New York</h3>
+                        <p class="house-price">$3,200,000</p>
+                        <p class="house-location">📍 New York, NY</p>
+                        <div class="house-features">
+                            <span>🛏️ 5 beds</span>
+                            <span>🚿 4 baths</span>
+                            <span>📐 3,200 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="house-card">
+                    <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=400&h=300&fit=crop" alt="House" class="house-image">
+                    <div class="house-info">
+                        <h3 class="house-title">Family house in Los Angeles</h3>
+                        <p class="house-price">$2,100,000</p>
+                        <p class="house-location">📍 Los Angeles, CA</p>
+                        <div class="house-features">
+                            <span>🛏️ 4 beds</span>
+                            <span>🚿 3 baths</span>
+                            <span>📐 2,200 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="house-card">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=300&fit=crop" alt="House" class="house-image">
+                    <div class="house-info">
+                        <h3 class="house-title">Studio in LA Uptown</h3>
+                        <p class="house-price">$950,000</p>
+                        <p class="house-location">📍 Los Angeles, CA</p>
+                        <div class="house-features">
+                            <span>🛏️ 2 beds</span>
+                            <span>🚿 1 bath</span>
+                            <span>📐 1,200 sqft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="house-card">
+                    <img src="https://images.unsplash.com/photo-1600566753151-384129cf4e3e?w=400&h=300&fit=crop" alt="House" class="house-image">
+                    <div class="house-info">
+                        <h3 class="house-title">Best house – Georgeville</h3>
+                        <p class="house-price">$1,650,000</p>
+                        <p class="house-location">📍 Georgia, US</p>
+                        <div class="house-features">
+                            <span>🛏️ 3 beds</span>
+                            <span>🚿 2 baths</span>
+                            <span>📐 1,900 sqft</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations -->
+    <section class="locations">
+        <div class="container">
+            <div class="loc-text">
+                <h2 class="section-title">Locations</h2>
+            <p class="section-subtitle">Nunc mi ante, fringilla eget iaculis et, maximus vel purus integer lacus urna, aliquet non <br> nisl sit amet.</p>
+            
+            </div>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <h3>San Francisco, CA</h3>
+                    <p>850 properties</p>
+                </div>
+                <div class="location-card">
+                    <h3>Los Angeles, CA</h3>
+                    <p>1,240 properties</p>
+                </div>
+                <div class="location-card">
+                    <h3>San Diego, CA</h3>
+                    <p>620 properties</p>
+                </div>
+                <div class="location-card">
+                    <h3>New York, NY</h3>
+                    <p>1,580 properties</p>
+                </div>
+                <div class="location-card">
+                    <h3>Las Vegas, NV</h3>
+                    <p>720 properties</p>
+                </div>
+                <div class="location-card">
+                    <h3>Miami, FL</h3>
+                    <p>940 properties</p>
+                </div>
+            </div>
+             <div style="display: flex; justify-content:center; margin-top:70px;">
+                 <button class="Explore">Explore properties</button>
+                    <button class="Contact">Contact agent<svg xmlns="http://www.w3.org/2000/svg" width="16" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai ai-ChevronRightSmall"><path d="M9 6l6 6-6 6"/></svg></button>
+             </div>
+                    
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <img src="./Frame.svg" alt="">
+            <h2>Families are our priority</h2>
+            <p>Curabitur eget aliquam elit. In mauris purus, auctor a eleifend non, placerat vel arcu. In non <br> consectetur lorem. Morbi non varius sapien suscipit mauri.</p>
+            <button class="btn btn-primary">Get started</button>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What customers say</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">Finding our dream home was so easy with Realco. The team was professional and helped us every step of the way. Highly recommended!</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Homeowner</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">Excellent service! They made the entire process smooth and stress-free. We couldn't be happier with our new home.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Property Investor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">The best real estate experience I've ever had. Professional, efficient, and truly cares about finding the right home for you.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <p>First-time Buyer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section class="blog">
+        <div class="container">
+            <h2 class="section-title">Latest posts</h2>
+            <p class="section-subtitle">Stay updated with the latest real estate trends and tips</p>
+            
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&h=250&fit=crop" alt="Blog" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 Nov 1, 2025</span>
+                            <span>👤 Admin</span>
+                        </div>
+">Top 5 tips to find house in New York</h3>
+                        <p class="blog-excerpt">Discover the best strategies for finding your perfect home in the bustling city of New York...</p>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=400&h=250&fit=crop" alt="Blog" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 Oct 28, 2025</span>
+                            <span>👤 Admin</span>
+                        </div>
+                        <h3 class="blog-title">How to watch for a house in Chicago</h3>
+                        <p class="blog-excerpt">Learn what to look for when searching for properties in Chicago's diverse neighborhoods...</p>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=400&h=250&fit=crop" alt="Blog" class="blog-image">
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>📅 Oct 25, 2025</span>
+                            <span>👤 Admin</span>
+                        </div>
+                        <h3 class="blog-title">Why buy house - Complete guide</h3>
+                        <p class="blog-excerpt">Everything you need to know about buying your first home and building equity...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="logo" style="color: white;">Realco</h3>
+                    <p style="color: #ccc; margin-top: 15px;">Your trusted partner in finding the perfect home for your family. We're committed to making your real estate journey seamless and successful.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Company</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Safety Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Licenses</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Install App</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">iOS App</a></li>
+                        <li><a href="#">Android App</a></li>
+                        <li><a href="#">Desktop App</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Realco. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
